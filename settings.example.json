@@ -1,0 +1,9 @@
+{
+  "timestamps": false,
+  "watchdog": true,
+  "silenceMinutes": 15,
+  "toolSilenceMinutes": 15,
+  "retry": false,
+  "alerts": false,
+  "sessions": {}
+}

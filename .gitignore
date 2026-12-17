@@ -1,0 +1,10 @@
+settings.json
+settings.local.json
+*.log
+*.tmp
+*.receipt
+*.zip
+__pycache__/
+node_modules/
+.env
+.env.*
